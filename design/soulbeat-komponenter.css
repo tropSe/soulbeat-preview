@@ -1,0 +1,173 @@
+/* SoulBeat — komponenter. Läses efter soulbeat-tokens.css. Samma fil som designsystemets components/bundle.css. */
+
+/* ---------- Bas ---------- */
+.sb, .sb * { box-sizing: border-box; }
+.sb { margin: 0; background: var(--grund); color: var(--text); font-family: var(--font-text);
+  font-size: 1.125rem; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+.sb img { display: block; max-width: 100%; height: auto; }
+.sb a { color: var(--text-lank); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.sb :focus-visible { outline: var(--kant-3) solid var(--fokus); outline-offset: 3px; }
+.sb-sida { width: 100%; max-width: var(--matt-sida); margin-inline: auto; padding-inline: var(--rum-5); }
+@media (min-width: 768px) { .sb-sida { padding-inline: var(--rum-7); } }
+.sb-sektion { padding-block: var(--rum-8); }
+@media (min-width: 1024px) { .sb-sektion { padding-block: var(--rum-9); } }
+.sb-brodtext { max-width: var(--matt-text); }
+.sb-sida > *, .sb-sektion > * { min-width: 0; }
+.sb-brodtext > * + * { margin-top: 1em; }
+
+/* ---------- Typografi (responsiv; skalan är ren kvart 4:3, bas 18 px) ---------- */
+.sb-ordbild { font-family: var(--font-visning); font-weight: 900; font-stretch: 62%;
+  font-size: clamp(4.74rem, 23vw, 11.24rem); line-height: .84; letter-spacing: -.01em; margin: 0; overflow-wrap: anywhere; }
+.sb-rubrik-1 { font-family: var(--font-visning); font-weight: 850; font-stretch: 75%;
+  font-size: clamp(2.667rem, 1.9rem + 3.2vw, 3.556rem); line-height: .95; margin: 0; text-wrap: balance; overflow-wrap: anywhere; hyphens: auto; }
+.sb-rubrik-2 { font-family: var(--font-visning); font-weight: 800; font-stretch: 85%;
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); line-height: 1; margin: 0; text-wrap: balance; overflow-wrap: anywhere; hyphens: auto; }
+.sb-siffra { font-family: var(--font-visning); font-weight: 800; font-stretch: 110%;
+  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.667rem); line-height: 1; font-variant-numeric: tabular-nums lining-nums; }
+.sb-etikett { font-family: var(--font-visning); font-weight: 700; font-stretch: 140%; font-size: 1.125rem; line-height: 1.2; margin: 0; }
+.sb-ingress { font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); line-height: 1.4; font-weight: 500; max-width: 30em; margin: 0; }
+.sb-liten { font-size: .875rem; line-height: 1.45; font-weight: 500; }
+
+/* ---------- Fält: identiteten bärs av färgfält, inte av en accent ---------- */
+.sb-falt-sol { background: var(--falt-sol); color: var(--text-pa-sol); --fokus: var(--text-pa-sol); --text-lank: var(--text-pa-sol); }
+.sb-falt-mossa { background: var(--falt-mossa); color: var(--text-pa-mossa); --fokus: var(--text-pa-mossa); --text-lank: var(--text-pa-mossa); }
+.sb-falt-trumskinn { background: var(--falt-trumskinn); color: var(--text-pa-trumskinn); --fokus: var(--text-pa-trumskinn); --text-lank: var(--text-pa-trumskinn); }
+.sb-falt-jord { background: var(--falt-jord); color: var(--text-pa-jord); --fokus: var(--accent-pa-jord); --text-lank: var(--accent-pa-jord); }
+.sb-falt-jord .sb-rubrik-1, .sb-falt-jord .sb-rubrik-2 { color: var(--accent-pa-jord); }
+/* Solfältet tål bara stor text (APCA Lc 46). Brödtext på sol läggs i .sb-platta. */
+.sb-platta { background: var(--grund); color: var(--text); padding: var(--rum-5); }
+
+/* ---------- Takten: månadens fredagar, den fjärde slagen ---------- */
+.sb-takt { display: flex; flex-wrap: wrap; align-items: center; gap: var(--rum-2); list-style: none; margin: 0; padding: 0; }
+.sb-takt li { inline-size: 3rem; block-size: 3rem; border: var(--kant-3) solid currentColor; border-radius: var(--radie-rund);
+  display: grid; place-items: center; font-family: var(--font-visning); font-weight: 800; font-stretch: 100%;
+  font-size: 1rem; font-variant-numeric: tabular-nums; }
+.sb-takt li[aria-current="date"] { background: currentColor; }
+.sb-takt li[aria-current="date"] span { color: var(--falt-sol); }
+.sb-falt-jord .sb-takt li[aria-current="date"] span { color: var(--falt-jord); }
+.sb-falt-mossa .sb-takt li[aria-current="date"] span { color: var(--falt-mossa); }
+.sb-takt .sb-takt-man { inline-size: auto; border: 0; padding-inline-start: var(--rum-1); font-stretch: 120%; }
+@media (prefers-reduced-motion: no-preference) {
+  .sb-takt li[aria-current="date"] { animation: sb-slag 900ms cubic-bezier(.3,1.6,.5,1) 400ms 1 both; }
+}
+@keyframes sb-slag { 0% { transform: scale(1); } 30% { transform: scale(1.14); } 100% { transform: scale(1); } }
+
+/* ---------- Hero ---------- */
+.sb-hero { border-bottom: var(--horisont) solid var(--text-pa-sol); }
+.sb-hero-topp { display: flex; align-items: center; justify-content: space-between; gap: var(--rum-4); padding-block: var(--rum-4); }
+.sb-hero-topp img { inline-size: 56px; }
+.sb-hero-topp nav a { color: inherit; white-space: nowrap; font-weight: 600; text-decoration: none; border-bottom: var(--kant-2) solid currentColor; padding-block: var(--rum-2); }
+.sb-hero-kropp { display: grid; gap: var(--rum-6); padding-block: var(--rum-6) var(--rum-7); }
+.sb-hero-kropp > * { min-width: 0; }
+.sb-hero-text { display: grid; gap: var(--rum-5); align-content: start; }
+.sb-hero-bild { margin: 0; }
+.sb-hero-bild img { inline-size: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 62% 12%; }
+@media (min-width: 1024px) {
+  .sb-hero-kropp { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; }
+}
+
+/* ---------- Premiärblock ---------- */
+.sb-premiar { display: grid; gap: var(--rum-5); }
+.sb-premiar-datum { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--rum-2) var(--rum-5); }
+.sb-premiar dl { display: grid; grid-template-columns: max-content 1fr; gap: var(--rum-1) var(--rum-4); margin: 0; }
+.sb-premiar dt { font-weight: 600; }
+.sb-premiar dd { margin: 0; }
+.sb-falt-sol .sb-premiar dl { font-size: 1.5rem; font-weight: 700; line-height: 1.3; } /* stor text: krav på sol */
+
+/* ---------- Knapp ---------- */
+.sb-knapp { display: inline-flex; align-items: center; justify-content: center; gap: var(--rum-2);
+  min-block-size: 3rem; padding: var(--rum-3) var(--rum-5); border: var(--kant-2) solid var(--knapp); border-radius: var(--radie-0);
+  background: var(--knapp); color: var(--text-pa-knapp); font: 600 1.125rem/1.2 var(--font-text);
+  text-decoration: none; text-align: center; text-wrap: balance; cursor: pointer; max-inline-size: 100%;
+  transition: background-color 120ms linear, transform 80ms linear; }
+.sb .sb-knapp { color: var(--text-pa-knapp); }
+.sb-knapp:hover { background: var(--terrakotta-800); border-color: var(--terrakotta-800); }
+[data-theme="kvall"] .sb-knapp:hover { background: var(--mossa-200); border-color: var(--mossa-200); }
+.sb-knapp:active { transform: translateY(2px); }
+.sb-knapp--linje, .sb .sb-knapp--linje { background: transparent; color: var(--text); border-color: var(--kant); }
+.sb-knapp--linje:hover { background: var(--text); color: var(--grund); border-color: var(--text); }
+/* På fält ärver knapparna fältets text och fyller med den */
+.sb-falt-sol .sb-knapp, .sb-falt-mossa .sb-knapp, .sb-falt-trumskinn .sb-knapp { background: var(--jord-950); border-color: var(--jord-950); color: var(--linne); }
+.sb-falt-sol .sb-knapp--linje, .sb-falt-mossa .sb-knapp--linje, .sb-falt-trumskinn .sb-knapp--linje { background: transparent; color: var(--jord-950); }
+.sb-falt-sol .sb-knapp--linje:hover, .sb-falt-mossa .sb-knapp--linje:hover, .sb-falt-trumskinn .sb-knapp--linje:hover { background: var(--jord-950); color: var(--linne); }
+.sb-falt-jord .sb-knapp { background: var(--accent-pa-jord); border-color: var(--accent-pa-jord); color: var(--jord-950); }
+.sb-falt-jord .sb-knapp:hover { background: var(--mossa-200); border-color: var(--mossa-200); }
+.sb-falt-jord .sb-knapp--linje { background: transparent; color: var(--text-pa-jord); border-color: var(--text-pa-jord); }
+.sb-falt-jord .sb-knapp--linje:hover { background: var(--text-pa-jord); color: var(--jord-950); }
+.sb-knapprad { display: flex; flex-wrap: wrap; gap: var(--rum-3); }
+
+/* ---------- Kalenderknappar ---------- */
+.sb-kalender { display: grid; gap: var(--rum-3); list-style: none; margin: 0; padding: 0; }
+.sb-kalender .sb-knapp { inline-size: 100%; justify-content: space-between; text-align: start; }
+.sb-kalender .sb-knapp small { font-weight: 500; font-size: .875rem; opacity: 1; }
+@media (min-width: 768px) { .sb-kalender { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Nyhetsbrev ---------- */
+.sb-nyhetsbrev { display: grid; gap: var(--rum-5); }
+.sb-nyhetsbrev form { display: grid; gap: var(--rum-2); max-inline-size: 36rem; }
+.sb-nyhetsbrev label { font-weight: 600; }
+.sb-nyhetsbrev .sb-rad { display: flex; flex-wrap: wrap; gap: var(--rum-3); }
+.sb-nyhetsbrev input[type="email"] { flex: 1 1 14rem; min-inline-size: 0; min-block-size: 3rem; padding: var(--rum-3) var(--rum-4);
+  border: var(--kant-2) solid var(--kant-falt); border-radius: var(--radie-1); background: var(--grund-falt); color: var(--text);
+  font: 400 1.125rem/1.3 var(--font-text); }
+.sb-falt-mossa .sb-nyhetsbrev input[type="email"] { border-color: var(--jord-950); background: var(--linne); color: var(--jord-950); }
+.sb-nyhetsbrev input[type="email"]:user-invalid { border-color: var(--fel); }
+.sb-nyhetsbrev .sb-fel { color: var(--fel); font-weight: 600; }
+.sb-falt-mossa .sb-nyhetsbrev .sb-fel { color: var(--jord-950); }
+.sb-nyhetsbrev .sb-tack { font-weight: 600; }
+.sb-dold { position: absolute !important; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- Bildvalv: bilden trycks på ett fält så att mjuka foton håller ---------- */
+.sb-bildvalv { margin: 0; display: grid; gap: var(--rum-2); inline-size: 100%; max-inline-size: var(--bild-max-mjuk); min-inline-size: 0; align-self: start; align-content: start; }
+.sb-bildvalv-yta { background: var(--falt-sol); overflow: hidden; line-height: 0; }
+.sb-bildvalv img { inline-size: 100%; aspect-ratio: 4 / 5; object-fit: cover;
+  filter: grayscale(1) contrast(1.12) brightness(1.04); mix-blend-mode: multiply; }
+.sb-bildvalv--trumskinn .sb-bildvalv-yta { background: var(--falt-trumskinn); }
+/* Mörka foton: ljusa upp före tryck, annars blir de en svart platta */
+.sb-bildvalv--mork img { filter: grayscale(1) contrast(1.05) brightness(1.55); }
+/* Färg bara för skarpa bilder (alexis-dans) */
+.sb-bildvalv--farg img { filter: none; mix-blend-mode: normal; }
+.sb-bildvalv[data-kvalitet="skarp"] { max-inline-size: var(--bild-max-skarp); }
+.sb-bildvalv[data-kvalitet="god"] { max-inline-size: var(--bild-max-god); }
+.sb-bildvalv[data-kvalitet="mjukast"] { max-inline-size: var(--bild-max-mjukast); }
+.sb-bildvalv[data-format="liggande"] img { aspect-ratio: 4 / 3; }
+.sb-bildvalv[data-format="kvadrat"] img { aspect-ratio: 1; }
+.sb-bildvalv figcaption { font-size: .875rem; line-height: 1.45; font-weight: 500; color: var(--text-dampad); }
+.sb-falt-mossa .sb-bildvalv figcaption, .sb-falt-trumskinn .sb-bildvalv figcaption { color: inherit; font-size: 1rem; font-weight: 600; }
+.sb-falt-sol .sb-bildvalv figcaption { color: inherit; font-size: 1.5rem; font-weight: 700; line-height: 1.25; } /* stor text: krav på sol */
+.sb-falt-sol .sb-bildvalv-yta { background: var(--falt-trumskinn); }
+
+/* ---------- Håll ihop klockslag och datum ---------- */
+.sb-siffra, .sb-nobr { white-space: nowrap; }
+
+/* ---------- Meny: bara Kalender på mobil, fyra länkar från 768 px ---------- */
+.sb-hero-topp nav ul { display: flex; gap: var(--rum-5); list-style: none; margin: 0; padding: 0; }
+.sb-hero-topp nav li:not(.sb-alltid) { display: none; }
+@media (min-width: 768px) { .sb-hero-topp nav li:not(.sb-alltid) { display: block; } }
+
+/* ---------- Intro: första sektionen efter heron ---------- */
+.sb-intro { display: grid; gap: var(--rum-5); max-inline-size: var(--matt-text); }
+.sb-intro .sb-knapprad { margin-top: var(--rum-2); }
+
+/* ---------- Upplägget: morgonens delar i ordning, utan klockslag ---------- */
+.sb-upplagg { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--rum-6); max-inline-size: var(--matt-text); }
+.sb-upplagg li { display: grid; gap: var(--rum-2); }
+.sb-upplagg p { margin: 0; }
+
+/* ---------- Frågor (FAQ) ---------- */
+.sb-fragor { display: grid; gap: var(--rum-3); max-inline-size: var(--matt-text); }
+.sb-fraga summary { display: flex; justify-content: space-between; align-items: center; gap: var(--rum-4); cursor: pointer;
+  list-style: none; min-block-size: 3rem; padding-block: var(--rum-2); font-weight: 600; font-size: 1.25rem; line-height: 1.3; }
+.sb-fraga summary::-webkit-details-marker { display: none; }
+.sb-fraga summary::after { content: "+"; flex: none; inline-size: 2.25rem; block-size: 2.25rem; display: grid; place-items: center;
+  border: var(--kant-2) solid currentColor; border-radius: var(--radie-0); font-family: var(--font-text); font-weight: 600; font-size: 1.5rem; line-height: 1; }
+.sb-fraga[open] summary::after { content: "–"; background: var(--text); color: var(--grund); border-color: var(--text); }
+.sb-fraga > :not(summary) { margin: 0 0 var(--rum-4); max-inline-size: var(--matt-text); }
+
+/* ---------- Citat: deltagarnas ord, ordagrant ---------- */
+.sb-citat { margin: 0; display: grid; gap: var(--rum-2); max-inline-size: 34em; }
+.sb-citat blockquote { margin: 0; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); line-height: 1.4; font-weight: 500; }
+.sb-citat figcaption { font-family: var(--font-visning); font-weight: 800; font-stretch: 100%; font-size: 1.125rem; }
+.sb-citatlista { display: grid; gap: var(--rum-7); }
+.sb-upplagg-nar { font-weight: 600; font-size: .875rem; line-height: 1.45; color: var(--text-dampad); }
+.sb-falt-trumskinn .sb-upplagg-nar { color: inherit; }

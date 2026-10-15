@@ -1,0 +1,120 @@
+/* SoulBeat — genererad från design/tokens.json (tokens_gen.py). Redigera inte för hand. */
+:root, [data-theme="dag"] {
+  --terrakotta-50: #fef4f0;
+  --terrakotta-100: #feeae0;
+  --terrakotta-200: #ffd3c0;
+  --terrakotta-300: #ffb798;
+  --terrakotta-400: #f99263;
+  --terrakotta-500: #e87134;
+  --terrakotta-600: #bb5b2a;
+  --terrakotta-700: #904621;
+  --terrakotta-800: #673117;
+  --terrakotta-900: #3d1c0b;
+  --terrakotta-950: #200f07;
+  --mossa-50: #f4fdcb;
+  --mossa-100: #ebf7b0;
+  --mossa-200: #d9e979;
+  --mossa-300: #c6d747;
+  --mossa-400: #adbc4a;
+  --mossa-500: #95a14b;
+  --mossa-600: #788143;
+  --mossa-700: #5c623b;
+  --mossa-800: #414531;
+  --mossa-900: #262817;
+  --mossa-950: #131506;
+  --ockra-50: #fff5ea;
+  --ockra-100: #ffebd3;
+  --ockra-200: #ffd6a5;
+  --ockra-300: #f7bf77;
+  --ockra-400: #d6a86e;
+  --ockra-500: #b59164;
+  --ockra-600: #907555;
+  --ockra-700: #6c5a45;
+  --ockra-800: #4a4136;
+  --ockra-900: #2d251c;
+  --ockra-950: #19120a;
+  --jord-50: #fdf5ef;
+  --jord-100: #f7ece4;
+  --jord-200: #e9dbd1;
+  --jord-300: #d7c7bc;
+  --jord-400: #bfada0;
+  --jord-500: #a89485;
+  --jord-600: #8b7666;
+  --jord-700: #6d594a;
+  --jord-800: #513e30;
+  --jord-900: #332215;
+  --jord-950: #1f0f04;
+  --linne: #fbfbf2;
+  --grund: var(--linne);
+  --grund-falt: var(--linne);
+  --text: var(--jord-950);
+  --text-dampad: var(--jord-700);
+  --text-lank: var(--terrakotta-700);
+  --falt-sol: var(--terrakotta-500);
+  --text-pa-sol: var(--jord-950);
+  --falt-mossa: var(--mossa-300);
+  --text-pa-mossa: var(--jord-950);
+  --falt-trumskinn: var(--ockra-200);
+  --text-pa-trumskinn: var(--jord-950);
+  --falt-jord: var(--jord-900);
+  --text-pa-jord: var(--linne);
+  --accent-pa-jord: var(--mossa-300);
+  --knapp: var(--jord-950);
+  --text-pa-knapp: var(--linne);
+  --kant: var(--jord-950);
+  --kant-falt: var(--jord-600);
+  --fokus: var(--jord-950);
+  --fel: var(--terrakotta-800);
+  --bekraftelse: var(--mossa-800);
+}
+[data-theme="kvall"] {
+  --grund: var(--jord-900);
+  --grund-falt: var(--jord-950);
+  --text: var(--linne);
+  --text-dampad: var(--ockra-200);
+  --text-lank: var(--terrakotta-200);
+  --falt-jord: var(--jord-950);
+  --knapp: var(--mossa-300);
+  --text-pa-knapp: var(--jord-950);
+  --kant: var(--linne);
+  --kant-falt: var(--jord-400);
+  --fokus: var(--mossa-300);
+  --fel: var(--terrakotta-200);
+  --bekraftelse: var(--mossa-200);
+}
+:root {
+  --rum-1: 4px;
+  --rum-2: 8px;
+  --rum-3: 12px;
+  --rum-4: 16px;
+  --rum-5: 24px;
+  --rum-6: 32px;
+  --rum-7: 48px;
+  --rum-8: 72px;
+  --rum-9: 120px;
+  --radie-0: 0;
+  --radie-1: 2px;
+  --radie-rund: 9999px;
+  --kant-2: 2px;
+  --kant-3: 3px;
+  --horisont: 6px;
+  --bild-max-skarp: 1400px;
+  --bild-max-god: 960px;
+  --bild-max-mjuk: 560px;
+  --bild-max-mjukast: 320px;
+  --matt-text: 62ch;
+  --matt-sida: 1240px;
+  --font-visning: "Anybody", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --font-text: "Familjen Grotesk", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+.ordbild { font-family: var(--font-visning); font-size: 179.79px; line-height: 0.84; font-weight: 900; font-stretch: 62%; letter-spacing: -0.01em; }
+.rubrik-1 { font-family: var(--font-visning); font-size: 56.89px; line-height: 0.95; font-weight: 850; font-stretch: 75%; }
+.rubrik-2 { font-family: var(--font-visning); font-size: 32px; line-height: 1.0; font-weight: 800; font-stretch: 85%; }
+.siffra { font-family: var(--font-visning); font-size: 42.67px; line-height: 1.0; font-weight: 800; font-stretch: 110%; }
+.etikett { font-family: var(--font-visning); font-size: 18px; line-height: 1.2; font-weight: 700; font-stretch: 140%; }
+.ingress { font-family: var(--font-text); font-size: 24px; line-height: 1.4; font-weight: 500; }
+.brodtext { font-family: var(--font-text); font-size: 18px; line-height: 1.6; font-weight: 400; }
+.knapptext { font-family: var(--font-text); font-size: 18px; line-height: 1.2; font-weight: 600; }
+.liten { font-family: var(--font-text); font-size: 14px; line-height: 1.45; font-weight: 500; }
+@font-face { font-family: "Anybody"; src: url("fonts/anybody-soulbeat.woff2") format("woff2"); font-weight: 600 900; font-stretch: 50% 150%; font-style: normal; font-display: swap; }
+@font-face { font-family: "Familjen Grotesk"; src: url("fonts/familjen-grotesk-soulbeat.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }

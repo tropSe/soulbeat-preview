@@ -1,0 +1,22 @@
+{
+  "ci": {
+    "collect": {
+      "url": ["https://soulbeat.se/"],
+      "numberOfRuns": 3,
+      "settings": { "onlyCategories": ["performance"] }
+    },
+    "assert": {
+      "assertions": {
+        "resource-summary:font:size": ["error", { "maxNumericValue": 61440 }],
+        "resource-summary:font:count": ["error", { "maxNumericValue": 2 }],
+        "resource-summary:third-party:count": ["error", { "maxNumericValue": 0 }],
+        "resource-summary:stylesheet:size": ["warn", { "maxNumericValue": 20480 }],
+        "resource-summary:total:size": ["warn", { "maxNumericValue": 614400 }],
+        "first-contentful-paint": ["warn", { "maxNumericValue": 1500 }],
+        "largest-contentful-paint": ["error", { "maxNumericValue": 2500 }],
+        "cumulative-layout-shift": ["error", { "maxNumericValue": 0.05 }],
+        "total-blocking-time": ["warn", { "maxNumericValue": 100 }]
+      }
+    }
+  }
+}
