@@ -115,7 +115,7 @@ C["Kalenderknappar"] = ("""# Kalenderknappar
 Tre knappar för kalendern: Google Kalender (huvudknapp), .ics och prenumeration.
 
 **Konsumenten ger:** `.cal-actions` med tre länkar exakt:
-1. `btn btn-main` till Google Kalender i UTC, `dates=20261127T070000Z/20261127T100000Z`, med `recur=RRULE:FREQ%3DMONTHLY;BYDAY%3D4FR`, `target="_blank" rel="noopener"`. Text: "Lägg till i Google Kalender".
+1. `btn btn-main` till Google Kalender i UTC, `dates=20261127T070000Z/20261127T100000Z`, utan återkommande regel (datumen efter premiären är preliminära och är bara med i .ics), `target="_blank" rel="noopener"`. Text: "Lägg till i Google Kalender".
 2. `btn btn-line` till `soulbeat.ics` med `download`. Text: "Ladda ner (.ics)". Rör aldrig filens UID.
 3. `btn btn-line` till `webcal://soulbeat.se/soulbeat.ics`. Text: "Prenumerera på serien".
 

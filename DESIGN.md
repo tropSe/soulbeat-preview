@@ -64,7 +64,7 @@ Kräm, rost och en serif med ett kursivt ord är också vad en AI väljer när i
 | Levande musik: shamantrumma, kora, handpan, gong | DJ-bås, lineup, headliners |
 | Gemenskap: man kommer ensam och går hem med folk | VIP, exklusivitet, "community" som säljord |
 | Jordnära: trägolv, gräs, orange tyg, bara fötter | Wellness-app: pastell, gradientbollar, glas |
-| Lokalt i Malmö, en fredag i månaden | Festival, retreatresa, Bali |
+| Lokalt i Malmö, en morgon i månaden | Festival, retreatresa, Bali |
 | Nyktert som en självklarhet | Nykterhetskampanj, pekpinne |
 
 ## Håll dig inom Gryning
