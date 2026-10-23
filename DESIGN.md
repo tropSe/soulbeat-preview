@@ -24,10 +24,10 @@ Klasserna är sajtens egna. Varje komponent har en levande förhandsvisning i de
 
 | Komponent | Markup | Regel i korthet |
 |---|---|---|
-| Hero | `header.hero` | Kicker, Soul*Beat*, tagline, faktarader, två knappar, valv framför randig sol, horisont 10 px |
-| Premiärblock | `.cal > .datecard` + `ul.ev-facts` | Datumkort i ink med Solpuls, fyra faktarutor, "Snart" i kursiv rust |
+| Hero | `header.hero` | Kicker, Soul*Beat*, tagline, faktarader (premiär, tid, plats, pris), två knappar, valv med dansbilden framför randig sol, horisont 10 px |
+| Premiärblock | `.cal > .datecard` + `ul.ev-facts` | Datumkort i ink med Solpuls, fyra faktarutor, pris med tillägg under |
 | Knapp | `.btn.btn-main`, `.btn.btn-line` | Piller, 1,5 px kant, hover rust eller sand |
-| Bildvalv | `div.arch` | Valv 999px 999px 0 0; bara alexis-dans utan valv, i `.band` |
+| Bildvalv | `div.arch` | Valv 999px 999px 0 0; alexis-dans i heroens valv och utan valv i `.band` |
 | Punktlista | `ul.pillars`, `ul.who`, `.bring` | Solpunkter som går genom solskalan |
 | Upplägget | `ol.day` | Fem delar, ordningsord i stället för klockslag, solen stiger |
 | Kalenderknappar | `.cal-actions` | Google (UTC) som huvudknapp, .ics, webcal |
@@ -43,7 +43,7 @@ Klasserna är sajtens egna. Varje komponent har en levande förhandsvisning i de
 - **Sektioner:** `section.pad` på `bg`, varannan `section.pad.alt` på `bg-2`. Ordningen på sajten: Hero → Om → Louna (alt) → Upplevelsen → För vem (alt) → Röster → bandet med alexis-dans → Kalender och plats (alt) → Frågor → Bakom SoulBeat (alt) → Kontakt och nyhetsbrev → Sidfot (ink).
 - **Sektionens huvud:** `.kicker` (versal etikett i rust), `.h2` med ett ord i kursiv rust (`<i>`), sedan `.lead` i muted. Exempel från sajten: "Från landning till *lounge*", "Boka in nästa *morgon*".
 - **Ett tema.** Sajten är alltid ljus och följer inte telefonens mörka läge. Mörkt förekommer bara som ytor: datumkortet och sidfoten i `ink`.
-- **Klockslag och datum** hålls ihop med `span.nw`: `<span class="nw">08–12</span>`.
+- **Klockslag och datum** hålls ihop med `span.nw`: `<span class="nw">08–11</span>`.
 
 ## Det som gör Gryning till SoulBeat
 
@@ -59,7 +59,7 @@ Kräm, rost och en serif med ett kursivt ord är också vad en AI väljer när i
 
 | SoulBeat är | SoulBeat är inte |
 |---|---|
-| En morgon: dagsljus, 08–12, te efteråt | Natt, klubbmörker, laser, neon |
+| En morgon: dagsljus, 08–11, te efteråt | Natt, klubbmörker, laser, neon |
 | Fri dans utan steg, kroppsligt | Yogastudio, stretch, "hitta din inre frid" |
 | Levande musik: shamantrumma, kora, handpan, gong | DJ-bås, lineup, headliners |
 | Gemenskap: man kommer ensam och går hem med folk | VIP, exklusivitet, "community" som säljord |
@@ -84,8 +84,8 @@ Kräm, rost och en serif med ett kursivt ord är också vad en AI väljer när i
 - Meningsversaler i rubriker och knappar. Etiketten (`.kicker`) skrivs med meningsversaler i koden ("Morgondans i Malmö") och visas i versaler via CSS.
 - Ett kursivt ord per rubrik, aldrig fler, och aldrig i brödtext.
 - Inga utropstecken och inga emoji i egen text. Deltagarnas citat står ordagrant, med sina utropstecken.
-- Ordet *nykter* står bara i FAQ. Aldrig i rubriker, knappar, annonser eller kalendertext.
-- Klockslag skrivs 08–12 med tankstreck. Skriv aldrig ut tider för delarna av morgonen; upplägget formas efter månadens tema.
+- Ordet *nykter* står högt upp, som en självklarhet och inte som en pekpinne (Alexis 2026-10-23): heroens etikett och ingress, Om-listan ("Helt nyktert"), kalendertexten, FAQ och metatexterna. Inte i rubriker (`h2`), knappar eller kursiva ord, och aldrig som kampanjbudskap.
+- Klockslag skrivs 08–11 med tankstreck. Skriv aldrig ut tider för delarna av morgonen; upplägget formas efter månadens tema.
 - Exempel på rätt ton: "Börja dagen i kroppen, inte i huvudet." "Kom och gå som du vill."
 
 ## Färg
@@ -96,7 +96,7 @@ Kräm, rost och en serif med ett kursivt ord är också vad en AI väljer när i
 | `bg-2` | #efe2cf | Sand. Varannan sektion (`.alt`) |
 | `ink` | #2a1810 | Text, huvudknapp, datumkort, sidfot, horisont |
 | `muted` | #5e4234 | Ingress, förklaringar, små etiketter |
-| `rust` | #a3391a | Etiketten, det kursiva ordet, "Snart", hover |
+| `rust` | #a3391a | Etiketten, det kursiva ordet, hover |
 | `sun-1` · `sun-12` · `sun-2` · `sun-23` · `sun-3` | #f6c08f · #f2a46f · #ec8a52 · #dc6c3e · #c8502c | Solen, solpunkterna, Solpuls. Grafik, aldrig brödtext |
 | `cream-on-ink` · `muted-on-ink` | #f7f0e6 · #d9c6b4 | Text på ink |
 | `line` | rgba(42,24,16,.16) | Tunna avdelare |
@@ -137,8 +137,8 @@ Bara `alexis-dans.webp` är skarp i fullbredd. De andra är uppskalade och mjuka
 
 | Kvalitet | Filer | Visas högst |
 |---|---|---|
-| skarp | alexis-dans | Bandet: full innehållsbredd, högst 600 px hög, object-position 62 % 12 % |
-| god | louna-shamantrumma | Heroens valv, 360 px |
+| skarp | alexis-dans | Bandet: full innehållsbredd, högst 600 px hög, object-position 62 % 12 %. Heroens valv: 280–360 px bred, object-position 80 % 50 % |
+| god | louna-shamantrumma | Används inte längre i heron (Alexis valde dansbilden 2026-10-23); finns kvar som bild |
 | mjuk | alexis-gitarr, alexis-piippo, louna-trad-meditation, louna-ponyo-eld, louna-dans-1, louna-dans-2, louna-ponyo-dans-glad, louna-grounding, soulbeat-altare | Valv 220–320 px |
 | mjukast | louna-kora, louna-handpan, louna-gong-meditation, louna-gong-ljus, louna-ponyo-ramtrummor | Valv högst 150–220 px |
 | används inte | louna-ponyo-dans | För suddig |
@@ -201,5 +201,5 @@ Testsidan för mobilen: https://claude.ai/artifact/9XxLohLidc2rvjBJfcVN4r (priva
 
 ## Öppna frågor till Alexis
 
-1. **"Redo för både jobbet och helgen"** står kvar i Om-texten och FAQ:n från tiden när det slutade 11. Ska jobbvinkeln vara kvar nu när det slutar 12?
+1. **"Redo för både jobbet och helgen"** står kvar i Om-texten och FAQ:n. Tiden är nu 08–11 igen, som när formuleringen skrevs. Ska den vara kvar?
 2. **Mappen `design/` och DESIGN.md publiceras** med sajten vid nästa push (Netlify publicerar hela repot). Det är ofarligt, men säg till om de hellre ska ligga utanför.

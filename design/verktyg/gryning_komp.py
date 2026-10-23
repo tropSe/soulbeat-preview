@@ -59,11 +59,11 @@ C["Premiarblock"] = ("""# Premiarblock
 
 Datumkortet i ink bredvid fyra faktarutor (När, Tid, Plats, Pris).
 
-**Konsumenten ger:** `.cal > .datecard` (veckodag i `.dow`, dag i `.day-n`, månad och år i `.mon`, tid i `.tm`, Solpuls på ink), och `ul.ev-facts` med fyra `li` som har `small` (etikett) och `strong` (värde). Pris som inte är satt skrivs "Snart" i `strong.tbd`.
+**Konsumenten ger:** `.cal > .datecard` (veckodag i `.dow`, dag i `.day-n`, månad och år i `.mon`, tid i `.tm`, Solpuls på ink), och `ul.ev-facts` med fyra `li` som har `small` (etikett) och `strong` (värde). Priset skrivs i `strong` ("269 kr"), med tillägget "eller 420 kr om du vill bidra mer" i ett `span` under.
 
 - Datumkortet har radien `card` (22 px) och centrerad text. Solpuls där är varianten på ink.
 - Faktarutorna står två och två på mobil och fyra i rad från 760 px, med `line` som avdelare.
-- Klockslag inom morgonen skrivs aldrig ut, bara 08–12.
+- Klockslag inom morgonen skrivs aldrig ut, bara 08–11.
 """, doc('<!-- @dsCard group="Sidan" height=520 width=1000 subtitle="Datumkort och faktarutor" -->', '<section class="pad alt"><div class="wrap">' + datecard_facts + "</div></section>"))
 
 C["Knapp"] = ("""# Knapp
@@ -115,7 +115,7 @@ C["Kalenderknappar"] = ("""# Kalenderknappar
 Tre knappar för kalendern: Google Kalender (huvudknapp), .ics och prenumeration.
 
 **Konsumenten ger:** `.cal-actions` med tre länkar exakt:
-1. `btn btn-main` till Google Kalender i UTC, `dates=20261127T070000Z/20261127T110000Z`, med `recur=RRULE:FREQ%3DMONTHLY;BYDAY%3D4FR`, `target="_blank" rel="noopener"`. Text: "Lägg till i Google Kalender".
+1. `btn btn-main` till Google Kalender i UTC, `dates=20261127T070000Z/20261127T100000Z`, med `recur=RRULE:FREQ%3DMONTHLY;BYDAY%3D4FR`, `target="_blank" rel="noopener"`. Text: "Lägg till i Google Kalender".
 2. `btn btn-line` till `soulbeat.ics` med `download`. Text: "Ladda ner (.ics)". Rör aldrig filens UID.
 3. `btn btn-line` till `webcal://soulbeat.se/soulbeat.ics`. Text: "Prenumerera på serien".
 
@@ -129,9 +129,9 @@ Vanliga frågor som `details`/`summary` med en liten cirkel som markör.
 **Konsumenten ger:** `.faq-grid` med rubrikkolumn (kicker, h2, lead) och `.faq` med ett `details` per fråga: frågan i `summary` (Instrument Serif 1.45rem), svaret i `p` (muted).
 
 - Stängd: cirkelns kant i `rust`. Öppen: cirkeln fylls med `sun-2`. Öppet läge syns också på att svaret visas, så färgen bär inte ensam betydelsen.
-- Ordet nykter får bara stå här, i ett lugnt svar.
-- Alla sju frågor finns på sajten; ändra inte svaren i sak.
-""", doc('<!-- @dsCard group="Sidan" height=640 width=1200 subtitle="Sju frågor, den första öppen" -->',
+- Ordet nykter står här i ett lugnt svar, och på sajten också i heron, Om-listan och kalendertexten.
+- Alla åtta frågor finns på sajten; ändra inte svaren i sak.
+""", doc('<!-- @dsCard group="Sidan" height=640 width=1200 subtitle="Åtta frågor, den första öppen" -->',
           '<section class="pad">' + faq.replace("<details>", "<details open>", 1) + "</section>"))
 
 C["Roster"] = ("""# Roster

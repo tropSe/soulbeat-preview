@@ -17,7 +17,7 @@ COLORS = [
     ("bg-2", "#efe2cf", "Sand. Grund för sektioner med klassen alt (Louna, För vem, Kalender, Bakom). ink och muted på den."),
     ("ink", "#2a1810", "Rubriker och brödtext på bg och bg-2. Grund för datumkortet och sidfoten. Huvudknappens fyllning."),
     ("muted", "#5e4234", "Ingress (lead), förklaringar, små etiketter på bg och bg-2."),
-    ("rust", "#a3391a", "Etiketten ovanför rubriker (kicker), det kursiva ordet i h2, \"Snart\", länk- och knapphover. Den enda accentfärgen för text."),
+    ("rust", "#a3391a", "Etiketten ovanför rubriker (kicker), det kursiva ordet i h2, länk- och knapphover. Den enda accentfärgen för text."),
     ("sun-1", "#f6c08f", "Solens ljusaste ton. Kursivt ord i sidfotens rubrik (på ink), knapphover i sidfoten, första solpunkten."),
     ("sun-12", "#f2a46f", "Mellanton i solskalan. Andra solpunkten i Upplägget och För vem."),
     ("sun-2", "#ec8a52", "Solens mitt. Solpunkter, öppen FAQ-markör. Grafik, aldrig text (2,2:1 mot bg)."),
