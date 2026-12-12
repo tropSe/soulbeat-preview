@@ -41,146 +41,98 @@ URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
 UID:soulbeat-20261218@soulbeat.se
-SEQUENCE:2
-DTSTAMP:20261106T180000Z
+SEQUENCE:3
+DTSTAMP:20261212T120000Z
 DTSTART;TZID=Europe/Stockholm:20261218T080000
 DTEND;TZID=Europe/Stockholm:20261218T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, fredag 18 december 2026. En nykter morgon m
- ed levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fe
- stsalen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget for
- mas efter månadens tema. Ta med vattenflaska\, bekväma kläder och någo
- t att sitta på.
-LOCATION:Ungdomens hus\, Malmö
-URL:https://soulbeat.se/
-END:VEVENT
-BEGIN:VEVENT
-UID:soulbeat-20270122@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270122T080000
-DTEND;TZID=Europe/Stockholm:20270122T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, fredag 22 januari 2027. En nykter morgon me
- d levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fes
- tsalen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget form
- as efter månadens tema. Ta med vattenflaska\, bekväma kläder och något
-  att sitta på.
-LOCATION:Ungdomens hus\, Malmö
+SUMMARY:SoulBeat
+STATUS:CONFIRMED
+DESCRIPTION:Fredag 18 december 2026\, kl 08–11. En nykter morgon med leva
+ nde ljudresa\, meditation och därefter fri dans i festsalen på Ungdomens
+  hus. Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbeat
+ .se. Upplägget formas efter månadens tema. Ta med vattenflaska\, bekväm
+ a kläder och något att sitta på.
+LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
 UID:soulbeat-20270123@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270123T080000
-DTEND;TZID=Europe/Stockholm:20270123T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, lördag 23 januari 2027. En nykter morgon m
- ed levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fe
- stsalen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget for
- mas efter månadens tema. Ta med vattenflaska\, bekväma kläder och någo
- t att sitta på.
-LOCATION:Ungdomens hus\, Malmö
-URL:https://soulbeat.se/
-END:VEVENT
-BEGIN:VEVENT
-UID:soulbeat-20270219@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270219T080000
-DTEND;TZID=Europe/Stockholm:20270219T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, fredag 19 februari 2027. En nykter morgon m
- ed levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fe
- stsalen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget for
- mas efter månadens tema. Ta med vattenflaska\, bekväma kläder och någo
- t att sitta på.
-LOCATION:Ungdomens hus\, Malmö
+SEQUENCE:7
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=Europe/Stockholm:20270123T090000
+DTEND;TZID=Europe/Stockholm:20270123T120000
+SUMMARY:SoulBeat
+STATUS:CONFIRMED
+DESCRIPTION:Lördag 23 januari 2027\, kl 09–12. En nykter morgon med leva
+ nde ljudresa\, meditation och därefter fri dans i festsalen på Ungdomens
+  hus. Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbeat
+ .se. Upplägget formas efter månadens tema. Ta med vattenflaska\, bekväm
+ a kläder och något att sitta på.
+LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
 UID:soulbeat-20270220@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270220T080000
-DTEND;TZID=Europe/Stockholm:20270220T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, lördag 20 februari 2027. En nykter morgon 
- med levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i f
- estsalen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget fo
- rmas efter månadens tema. Ta med vattenflaska\, bekväma kläder och någ
- ot att sitta på.
-LOCATION:Ungdomens hus\, Malmö
+SEQUENCE:7
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=Europe/Stockholm:20270220T090000
+DTEND;TZID=Europe/Stockholm:20270220T120000
+SUMMARY:SoulBeat
+STATUS:CONFIRMED
+DESCRIPTION:Lördag 20 februari 2027\, kl 09–12. En nykter morgon med lev
+ ande ljudresa\, meditation och därefter fri dans i festsalen på Ungdomen
+ s hus. Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbea
+ t.se. Upplägget formas efter månadens tema. Ta med vattenflaska\, bekvä
+ ma kläder och något att sitta på.
+LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
-UID:soulbeat-20270327@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270327T080000
-DTEND;TZID=Europe/Stockholm:20270327T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, lördag 27 mars 2027. En nykter morgon med 
- levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fests
- alen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget formas
-  efter månadens tema. Ta med vattenflaska\, bekväma kläder och något a
- tt sitta på.
-LOCATION:Ungdomens hus\, Malmö
+UID:soulbeat-20270321@soulbeat.se
+SEQUENCE:0
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=Europe/Stockholm:20270321T090000
+DTEND;TZID=Europe/Stockholm:20270321T120000
+SUMMARY:SoulBeat
+STATUS:CONFIRMED
+DESCRIPTION:Söndag 21 mars 2027\, kl 09–12. En nykter morgon med levande
+  ljudresa\, meditation och därefter fri dans i festsalen på Ungdomens hu
+ s. Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbeat.se
+ . Upplägget formas efter månadens tema. Ta med vattenflaska\, bekväma k
+ läder och något att sitta på.
+LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
-UID:soulbeat-20270423@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270423T080000
-DTEND;TZID=Europe/Stockholm:20270423T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, fredag 23 april 2027. En nykter morgon med 
- levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fests
- alen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget formas
-  efter månadens tema. Ta med vattenflaska\, bekväma kläder och något a
- tt sitta på.
-LOCATION:Ungdomens hus\, Malmö
+UID:soulbeat-20270418@soulbeat.se
+SEQUENCE:0
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=Europe/Stockholm:20270418T080000
+DTEND;TZID=Europe/Stockholm:20270418T110000
+SUMMARY:SoulBeat
+STATUS:CONFIRMED
+DESCRIPTION:Söndag 18 april 2027\, kl 08–11. En nykter morgon med levand
+ e ljudresa\, meditation och därefter fri dans i festsalen på Ungdomens h
+ us. Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbeat.s
+ e. Upplägget formas efter månadens tema. Ta med vattenflaska\, bekväma 
+ kläder och något att sitta på.
+LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
-UID:soulbeat-20270430@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270430T080000
-DTEND;TZID=Europe/Stockholm:20270430T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, fredag 30 april 2027. En nykter morgon med 
- levande ljudresa\, meditation och därefter fri dans\, kl 08–11, i fests
- alen på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget formas
-  efter månadens tema. Ta med vattenflaska\, bekväma kläder och något a
- tt sitta på.
-LOCATION:Ungdomens hus\, Malmö
-URL:https://soulbeat.se/
-END:VEVENT
-BEGIN:VEVENT
-UID:soulbeat-20270528@soulbeat.se
-SEQUENCE:6
-DTSTAMP:20261106T180000Z
-DTSTART;TZID=Europe/Stockholm:20270528T080000
-DTEND;TZID=Europe/Stockholm:20270528T110000
-SUMMARY:SoulBeat (preliminärt)
-STATUS:TENTATIVE
-DESCRIPTION:Preliminärt datum, fredag 28 maj 2027. En nykter morgon med le
- vande ljudresa\, meditation och därefter fri dans\, kl 08–11, i festsal
- en på Ungdomens hus. Pris 169–420 kr efter inkomst. Upplägget formas e
- fter månadens tema. Ta med vattenflaska\, bekväma kläder och något att
-  sitta på.
-LOCATION:Ungdomens hus\, Malmö
+UID:soulbeat-20270516@soulbeat.se
+SEQUENCE:0
+DTSTAMP:20261212T120000Z
+DTSTART;TZID=Europe/Stockholm:20270516T090000
+DTEND;TZID=Europe/Stockholm:20270516T120000
+SUMMARY:SoulBeat
+STATUS:CONFIRMED
+DESCRIPTION:Söndag 16 maj 2027\, kl 09–12. En nykter morgon med levande 
+ ljudresa\, meditation och därefter fri dans i festsalen på Ungdomens hus
+ . Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbeat.se.
+  Upplägget formas efter månadens tema. Ta med vattenflaska\, bekväma kl
+ äder och något att sitta på.
+LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
 END:VCALENDAR
