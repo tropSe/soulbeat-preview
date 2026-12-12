@@ -4,9 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>SoulBeat – ljudresa, meditation och dans i Malmö</title>
-<meta name="description" content="SoulBeat är en nykter morgon på Ungdomens hus i Malmö: en levande ljudresa med Louna, meditation och därefter fri dans. En morgon i månaden, kl 08–11. Premiär fredag 27 november 2026. Du väljer pris efter inkomst." />
+<meta name="description" content="SoulBeat är en nykter morgon på Ungdomens hus i Malmö: en levande ljudresa med Louna, meditation och därefter fri dans. En morgon i månaden, tre timmar. Nästa morgon är fredag 18 december 2026 kl 08–11. Du väljer pris efter inkomst." />
 <meta property="og:title" content="SoulBeat – ljudresa, meditation och dans i Malmö" />
-<meta property="og:description" content="En nykter morgon med levande ljudresa, meditation och därefter fri dans. En morgon i månaden, kl 08–11. Premiär 27 november." />
+<meta property="og:description" content="En nykter morgon med levande ljudresa, meditation och därefter fri dans. En morgon i månaden. Nästa morgon fredag 18 december." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://soulbeat.se/" />
 <meta property="og:locale" content="sv_SE" />
@@ -179,9 +179,13 @@
   .cal-text { color: var(--muted); margin-top: 20px; max-width: 600px; }
   .cal-actions { display: grid; gap: 10px; margin-top: 22px; }
 
-  /* Biljetter: två färdiga block. Läget styrs av data-biljetter på <body>. */
+  /* Biljetter: färdiga block. Läget styrs av data-biljetter på <body>:
+     "tidig" = 99-knappen + inkomst, "ordinarie" = bara inkomst, "kommer" = inga köpknappar, text om att biljetterna släpps snart. */
   body[data-biljetter="tidig"] .tix-ordinarie,
-  body[data-biljetter="ordinarie"] .tix-tidig { display: none; }
+  body[data-biljetter="ordinarie"] .tix-tidig,
+  body[data-biljetter="kommer"] .tix-tidig,
+  body[data-biljetter="kommer"] .tix-kop,
+  body:not([data-biljetter="kommer"]) .tix-kommer { display: none; }
   .tix { margin-top: 24px; padding: 22px; border-radius: 22px; background: var(--bg); border: 1px solid var(--line); }
   .tix-head { font-family: "Instrument Serif", serif; font-size: 1.6rem; line-height: 1.15; }
   .tix-sub { color: var(--muted); margin-top: 4px; }
@@ -303,8 +307,9 @@
   }
 </style>
 </head>
-<!-- Biljettläge: "ordinarie" sedan 22 nov 2026, då alla 20 tidiga biljetter (99 kr) var sålda. Bara knappen för pris efter inkomst (169–420 kr) syns. "tidig" visar 99-knappen igen. -->
-<body data-biljetter="ordinarie">
+<!-- Biljettläge: "kommer" sedan 12 dec 2026. Stripe-länkarna gällde premiären 27 nov, och 18 december har ingen egen länk än.
+     När länken finns: byt href på knapparna med klassen tix-kop-lank och sätt läget till "ordinarie". -->
+<body data-biljetter="kommer">
 
 <!-- ===== HERO ===== -->
 <header class="hero" id="top">
@@ -328,13 +333,13 @@
         <p class="tagline">Börja dagen i kroppen, inte i huvudet.</p>
         <p class="intro">En nykter morgon med levande ljudresa, meditation och därefter fri dans. En morgon i månaden.</p>
         <ul class="facts">
-          <li><b>Premiär</b><span>fredag 27 november 2026</span></li>
-          <li><b>Tid</b><span>08–11</span></li>
+          <li><b>Nästa</b><span>fredag 18 december 2026, kl 08–11</span></li>
+          <li><b>Tid</b><span>En morgon i månaden, tre timmar</span></li>
           <li><b>Plats</b><span>Ungdomens hus, Malmö</span></li>
           <li><b>Pris</b><span>Du väljer själv mellan 169 och 420 kr efter inkomst</span></li>
         </ul>
         <div class="ctas">
-          <a class="btn btn-main" href="#kalender">Kom på premiären</a>
+          <a class="btn btn-main" href="#kalender">Se alla datum</a>
           <a class="btn btn-line" href="#upplevelsen">Så går morgonen till</a>
         </div>
       </div>
@@ -345,7 +350,7 @@
           <path d="M0 280 a280 280 0 0 1 560 0 Z" fill="url(#sg)" mask="url(#sm)"/>
         </svg>
         <div class="arch hero-arch"><img src="bilder/louna-shamantrumma.webp" alt="Louna spelar shamantrumma i ett fält" width="960" height="960" fetchpriority="high" /></div>
-        <a class="btn btn-main hero-tix" href="#biljetter">Köp biljett · fre 27 nov</a>
+        <a class="btn btn-main hero-tix" href="#biljetter"><span class="tix-kop">Köp biljett · fre 18 dec</span><span class="tix-kommer">Nästa morgon · fre 18 dec</span></a>
       </div>
     </div>
   </div>
@@ -361,7 +366,7 @@
       <p class="kicker">Vad är SoulBeat?</p>
       <h2 class="h2">En morgon för <i>musik</i>, stillhet och rörelse</h2>
       <p class="lead big">Louna öppnar med en levande ljudresa och guidad meditation. Därefter dansar vi fritt, utan prestation och utan steg att lära sig.</p>
-      <p class="lead">SoulBeat är en nykter morgon med levande musik, meditation och fri dans. Vi ses en morgon i månaden, kl <span class="nw">08–11</span>, och du går därifrån redo för både jobbet och helgen.</p>
+      <p class="lead">SoulBeat är en nykter morgon med levande musik, meditation och fri dans. Vi ses en morgon i månaden, i tre timmar, och du går därifrån redo för resten av dagen.</p>
     </div>
     <ul class="pillars">
       <li><span class="sun-dot" style="background:var(--sun-1)"></span><span><b>Levande ljudresa</b><span class="t">Shamantrumma, kora, gong och levande trummor.</span></span></li>
@@ -398,7 +403,7 @@
       <div>
         <p class="kicker">Upplevelsen</p>
         <h2 class="h2">Från landning<br>till <i>lounge</i></h2>
-        <p class="lead">En morgon kl <span class="nw">08–11</span>. Loungen öppnar 08.00 och festsalen 08.20. Kl 08.30 börjar välkomnandet och meditationen, och dörrarna till salen är stängda fram till 09.00. Dansen börjar 09.10, och 10.30 samlas vi i cirkel innan loungen. Upplägget i detalj formas efter månadens tema.</p>
+        <p class="lead">En morgon på tre timmar, kl <span class="nw">08–11</span> eller <span class="nw">09–12</span> beroende på datum. Tiderna här gäller en morgon som börjar 08.00. Börjar den 09.00 flyttas allt en timme. Loungen öppnar 08.00 och festsalen 08.20. Kl 08.30 börjar välkomnandet och meditationen, och dörrarna till salen är stängda fram till 09.00. Dansen börjar 09.10, och 10.30 samlas vi i cirkel innan loungen. Upplägget i detalj formas efter månadens tema.</p>
       </div>
       <div class="exp-photos">
         <div class="arch small-arch"><img src="bilder/louna-gong-meditation.webp" alt="Meditation framför gong i ett ljust rum" width="1050" height="1400" loading="lazy" decoding="async" /></div>
@@ -414,7 +419,7 @@
       <li><div class="dot"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="21" fill="#ec8a52"/></svg></div>
         <div><span class="step">Sedan</span><h3>Meditation</h3><p>Guidad meditation med stillhet och andning.</p></div></li>
       <li><div class="dot"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="21" fill="#dc6c3e"/></svg></div>
-        <div><span class="step">Därefter</span><h3>Dans</h3><p>Fri dans till levande musik från 09.10. Vill du bara dansa kommer du till 09.00.</p></div></li>
+        <div><span class="step">Därefter</span><h3>Dans</h3><p>Fri dans till levande musik från 09.10, eller 10.10 när morgonen börjar 09.00. Vill du bara dansa kommer du när dörrarna öppnar igen, 09.00 eller 10.00.</p></div></li>
       <li><div class="dot"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="21" fill="#c8502c"/></svg></div>
         <div><span class="step">Efteråt</span><h3>Loungen</h3><p>Vi hänger kvar, minglar och äter något gott till teet.</p></div></li>
     </ol>
@@ -458,24 +463,24 @@
   <div class="wrap">
     <p class="kicker">Kalender och plats</p>
     <h2 class="h2">Boka in nästa <i>morgon</i></h2>
-    <p class="lead">Premiär fredag 27 november. Sedan ses vi en morgon i månaden, och vårens datum är preliminära. Prenumerera så dyker varje datum upp i din kalender.</p>
+    <p class="lead">Nästa morgon är fredag 18 december. Sedan ses vi en morgon i månaden fram till maj. Prenumerera så dyker varje datum upp i din kalender.</p>
 
     <div class="cal">
       <div class="datecard">
         <div class="dow">Fredag</div>
-        <div class="day-n">27</div>
-        <div class="mon">november 2026</div>
+        <div class="day-n">18</div>
+        <div class="mon">december 2026</div>
         <div class="tm">kl 08–11</div>
         <svg viewBox="0 0 120 72" aria-hidden="true"><defs><linearGradient id="lg-date" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c08f"/><stop offset=".55" stop-color="#ec8a52"/><stop offset="1" stop-color="#c8502c"/></linearGradient></defs><path d="M18 60 a42 42 0 0 1 84 0 Z" fill="url(#lg-date)"/><rect x="18" y="48" width="84" height="3" fill="#2a1810"/><path d="M3 60 H44 L50 60 L57 26 L65 70 L71 44 L75 60 H117" fill="none" stroke="#f7f0e6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
       <div>
         <ul class="ev-facts">
-          <li><small>När</small><strong>Fre 27 nov</strong></li>
+          <li><small>När</small><strong>Fre 18 dec</strong></li>
           <li><small>Tid</small><strong>08–11</strong></li>
           <li><small>Plats</small><strong>Ungdomens hus</strong></li>
           <li><small>Pris</small><strong>169–420 kr</strong><span>du väljer efter inkomst</span></li>
         </ul>
-        <p class="cal-text">Premiär för SoulBeat. En nykter morgon med levande ljudresa, meditation och därefter fri dans, kl <span class="nw">08–11</span>, i festsalen på Ungdomens hus. Upplägget formas efter månadens tema, och vi avslutar i loungen.</p>
+        <p class="cal-text">Årets sista SoulBeat. En nykter morgon med levande ljudresa, meditation och därefter fri dans, kl <span class="nw">08–11</span>, i festsalen på Ungdomens hus. Upplägget formas efter månadens tema, och vi avslutar i loungen.</p>
 
         <div class="tix-wrap" id="biljetter">
         <div class="tix">
@@ -485,15 +490,17 @@
             <div class="tix-btns"><a class="btn btn-main" href="https://buy.stripe.com/aFacN53qWeSR5I55uycEw04?locale=sv">Tidig biljett 99 kr</a></div>
           </div>
           <p class="tix-label">Pris efter inkomst</p>
+          <p class="tix-sub tix-kommer">Biljetterna till 18 december släpps här inom kort. Du väljer själv beloppet, mellan 169 och 420 kr. Alla får samma morgon. Vill du få veta när de släpps, lämna din e-post under <a href="#nyhetsbrev">Nyhetsbrev</a>.</p>
+          <div class="tix-kop">
           <p class="tix-sub"><span class="tix-ordinarie">De tidiga biljetterna är slut. </span>Du väljer själv beloppet i kassan, mellan 169 och 420 kr. Alla får samma morgon.</p>
-          <div class="tix-btns"><a class="btn btn-main" href="https://buy.stripe.com/eVq8wPd1w8ut5I58GKcEw05?locale=sv">Välj pris efter inkomst</a></div>
+          <div class="tix-btns"><a class="btn btn-main tix-kop-lank" href="https://buy.stripe.com/eVq8wPd1w8ut5I58GKcEw05?locale=sv">Välj pris efter inkomst</a></div>
+          </div>
           <p class="tix-note">Alla priser inkluderar 6&nbsp;% moms. Betalningen visas som Tropse AB. <a href="kopvillkor.html">Köpvillkor</a></p>
         </div>
         </div>
 
         <div class="cal-actions">
-          <a class="btn btn-line" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=SoulBeat&dates=20261127T070000Z/20261127T100000Z&details=En%20nykter%20morgon%20med%20levande%20ljudresa%2C%20meditation%20och%20d%C3%A4refter%20fri%20dans.%20Kl%2008%E2%80%9311%2C%20uppl%C3%A4gget%20f%C3%B6ljer%20m%C3%A5nadens%20tema.%20Du%20v%C3%A4ljer%20pris%20efter%20inkomst%2C%20169%E2%80%93420%20kr.%20Biljetter%20p%C3%A5%20soulbeat.se.&location=Ungdomens+hus%2C+Malm%C3%B6" target="_blank" rel="noopener">Lägg till i Google Kalender</a>
-          <a class="btn btn-line" href="https://www.facebook.com/events/1452131226860801/" target="_blank" rel="noopener">Evenemanget på Facebook</a>
+          <a class="btn btn-line" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=SoulBeat&dates=20261218T070000Z/20261218T100000Z&details=En%20nykter%20morgon%20med%20levande%20ljudresa%2C%20meditation%20och%20d%C3%A4refter%20fri%20dans.%20Kl%2008%E2%80%9311%2C%20uppl%C3%A4gget%20f%C3%B6ljer%20m%C3%A5nadens%20tema.%20Du%20v%C3%A4ljer%20pris%20efter%20inkomst%2C%20169%E2%80%93420%20kr.%20Biljetter%20p%C3%A5%20soulbeat.se.&location=Ungdomens+hus%2C+Malm%C3%B6" target="_blank" rel="noopener">Lägg till i Google Kalender</a>
           <a class="btn btn-line" href="soulbeat.ics" download>Ladda ner (.ics)</a>
           <a class="btn btn-line" href="webcal://soulbeat.se/soulbeat.ics">Prenumerera på serien</a>
         </div>
@@ -504,19 +511,17 @@
       <div>
         <h3>Kommande morgnar</h3>
         <ul>
-          <li><span class="sun-dot"></span>Fredag 27 november 2026, premiär</li>
-          <li><span class="sun-dot"></span>Fredag 18 december, preliminärt</li>
-          <li><span class="sun-dot"></span>Fredag 22 och lördag 23 januari, preliminärt</li>
-          <li><span class="sun-dot"></span>Fredag 19 och lördag 20 februari, preliminärt</li>
-          <li><span class="sun-dot"></span>Lördag 27 mars, preliminärt</li>
-          <li><span class="sun-dot"></span>Fredag 23 april, preliminärt</li>
-          <li><span class="sun-dot"></span>Fredag 30 april, preliminärt</li>
-          <li><span class="sun-dot"></span>Fredag 28 maj, preliminärt</li>
+          <li><span class="sun-dot"></span>Fredag 18 december 2026, kl <span class="nw">08–11</span></li>
+          <li><span class="sun-dot"></span>Lördag 23 januari 2027, kl <span class="nw">09–12</span></li>
+          <li><span class="sun-dot"></span>Lördag 20 februari 2027, kl <span class="nw">09–12</span></li>
+          <li><span class="sun-dot"></span>Söndag 21 mars 2027, kl <span class="nw">09–12</span></li>
+          <li><span class="sun-dot"></span>Söndag 18 april 2027, kl <span class="nw">08–11</span></li>
+          <li><span class="sun-dot"></span>Söndag 16 maj 2027, kl <span class="nw">09–12</span></li>
         </ul>
       </div>
       <div>
         <h3>Om datumen</h3>
-        <p class="cal-text" style="margin-top:0">Premiären är bekräftad. Datumen efter den är preliminära tills vi bekräftar dem, och fler kommer. Alla morgnar går kl <span class="nw">08–11</span>.</p>
+        <p class="cal-text" style="margin-top:0">Alla morgnar är i festsalen på Ungdomens hus i Malmö. Tiden skiftar mellan <span class="nw">08–11</span> och <span class="nw">09–12</span>, så kolla datumet du kommer på. Biljetter till varje morgon släpps här på sidan.</p>
       </div>
     </div>
 
@@ -533,7 +538,7 @@
         <h3>Bra att veta</h3>
         <ul>
           <li><span class="sun-dot"></span>Vi pratar inte under dansen</li>
-          <li><span class="sun-dot"></span>Dörrarna till salen är stängda 08.30–09.00. Kom gärna till 08.20</li>
+          <li><span class="sun-dot"></span>Dörrarna till salen är stängda en halvtimme under meditationen, 08.30–09.00 eller 09.30–10.00. Kom gärna tio minuter innan dess</li>
           <li><span class="sun-dot"></span>Efteråt finns lounge med te, nötter, frukt, vindruvor och dadlar</li>
         </ul>
       </div>
@@ -558,12 +563,13 @@
       <p class="lead">Hittar du inte svaret? Ring eller mejla Alexis, kontaktuppgifterna finns längre ner.</p>
     </div>
     <div class="faq">
-      <details><summary>När och hur ofta är det?</summary><p>En morgon i månaden, kl <span class="nw">08–11</span>. Premiär fredag 27 november 2026, och vårens datum är preliminära: se Kalender. Du startar dagen med energi och är redo för både jobbet och helgen.</p></details>
+      <details><summary>När och hur ofta är det?</summary><p>En morgon i månaden, i tre timmar: kl <span class="nw">08–11</span> eller <span class="nw">09–12</span> beroende på datum. Nästa är fredag 18 december, och alla datum fram till maj står under Kalender. Du startar dagen med energi.</p></details>
       <details><summary>Behöver jag kunna dansa?</summary><p>Nej. Här dansar vi fritt, utan prestation. Det finns inga steg att lära sig och inget rätt eller fel. Du rör dig som det känns.</p></details>
       <details><summary>Vad kostar det?</summary><p>Du väljer själv ett belopp mellan 169 och 420 kr efter inkomst. Alla får samma morgon, och alla priser inkluderar 6&nbsp;% moms.</p>
         <div class="tix">
           <div class="tix-btns tix-tidig"><a class="btn btn-main" href="https://buy.stripe.com/aFacN53qWeSR5I55uycEw04?locale=sv">Tidig biljett 99 kr</a></div>
-          <div class="tix-btns"><a class="btn btn-main" href="https://buy.stripe.com/eVq8wPd1w8ut5I58GKcEw05?locale=sv">Välj pris efter inkomst</a></div>
+          <div class="tix-btns tix-kop"><a class="btn btn-main tix-kop-lank" href="https://buy.stripe.com/eVq8wPd1w8ut5I58GKcEw05?locale=sv">Välj pris efter inkomst</a></div>
+          <p class="tix-note tix-kommer">Biljetterna till 18 december släpps här inom kort.</p>
           <p class="tix-note">Betalningen visas som Tropse AB. <a href="kopvillkor.html">Köpvillkor</a></p>
         </div>
       </details>
@@ -571,7 +577,7 @@
       <details><summary>Är det nyktert?</summary><p>Ja, helt nyktert. Energin kommer från musiken, rörelsen och gemenskapen.</p></details>
       <details><summary>Vad ska jag ta med?</summary><p>Vattenflaska, bekväma kläder och något att sitta på, en yogamatta eller kudde.</p></details>
       <details><summary>Får man prata under dansen?</summary><p>Nej, vi pratar inte under själva dansen. Det är ett tryggt rum för eget utforskande. Efteråt hänger vi kvar och pratar i loungen.</p></details>
-      <details><summary>När ska jag komma?</summary><p>Loungen öppnar 08.00 och festsalen 08.20. Dörrarna till salen stängs 08.30 och öppnas igen 09.00, så kom gärna till 08.20. Vill du bara dansa kommer du till 09.00, och efter det stannar du så länge du vill.</p></details>
+      <details><summary>När ska jag komma?</summary><p>På en morgon kl <span class="nw">08–11</span> öppnar loungen 08.00 och festsalen 08.20. Dörrarna till salen stängs 08.30 och öppnas igen 09.00, så kom gärna till 08.20. Vill du bara dansa kommer du till 09.00, och efter det stannar du så länge du vill. På en morgon kl <span class="nw">09–12</span> är allt en timme senare.</p></details>
       <details><summary>Kan jag komma själv?</summary><p>Absolut. Du behöver inte känna någon. Efter dansen finns loungen med te, nötter, frukt, vindruvor och dadlar, och där är det lätt att mötas.</p></details>
     </div>
   </div>
@@ -628,7 +634,7 @@
     <div class="foot-cta">
       <svg viewBox="0 0 120 72" aria-hidden="true"><defs><linearGradient id="lg-foot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c08f"/><stop offset=".55" stop-color="#ec8a52"/><stop offset="1" stop-color="#c8502c"/></linearGradient></defs><path d="M18 60 a42 42 0 0 1 84 0 Z" fill="url(#lg-foot)"/><rect x="18" y="48" width="84" height="3" fill="#2a1810"/><path d="M3 60 H44 L50 60 L57 26 L65 70 L71 44 L75 60 H117" fill="none" stroke="#f7f0e6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       <h2>Vi ses på <i>morgonen</i></h2>
-      <p>Fredag 27 november, kl <span class="nw">08–11</span>, Ungdomens hus i Malmö.</p>
+      <p>Fredag 18 december, kl <span class="nw">08–11</span>, Ungdomens hus i Malmö.</p>
       <a href="#kalender" class="btn">Se kalendern</a>
     </div>
     <div class="foot-bottom">
