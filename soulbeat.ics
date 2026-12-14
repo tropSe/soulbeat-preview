@@ -41,17 +41,14 @@ URL:https://soulbeat.se/
 END:VEVENT
 BEGIN:VEVENT
 UID:soulbeat-20261218@soulbeat.se
-SEQUENCE:3
-DTSTAMP:20261212T120000Z
+SEQUENCE:4
+DTSTAMP:20261214T120000Z
 DTSTART;TZID=Europe/Stockholm:20261218T080000
 DTEND;TZID=Europe/Stockholm:20261218T110000
-SUMMARY:SoulBeat
-STATUS:CONFIRMED
-DESCRIPTION:Fredag 18 december 2026\, kl 08–11. En nykter morgon med leva
- nde ljudresa\, meditation och därefter fri dans i festsalen på Ungdomens
-  hus. Du väljer pris efter inkomst\, 169–420 kr. Biljetter på soulbeat
- .se. Upplägget formas efter månadens tema. Ta med vattenflaska\, bekväm
- a kläder och något att sitta på.
+SUMMARY:SoulBeat (inställd)
+STATUS:CANCELLED
+DESCRIPTION:Morgonen 18 december är inställd. Nästa SoulBeat är lördag
+  23 januari 2027 kl 09–12 i festsalen på Ungdomens hus.
 LOCATION:Ungdomens hus\, Festsalen\, Malmö
 URL:https://soulbeat.se/
 END:VEVENT
